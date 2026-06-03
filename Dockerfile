@@ -1,5 +1,5 @@
 # Multi-stage Dockerfile for Next.js + API server
-FROM node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293 AS base
+FROM node:26-alpine@sha256:144769ec3f32e8ee36b3cfde91e82bee25d9367b20f31a151f3f7eea3a2a8541 AS base
 
 # Install dependencies only when needed
 FROM base AS deps
