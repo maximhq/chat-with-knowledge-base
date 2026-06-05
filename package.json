@@ -32,7 +32,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "immer": "^10.1.1",
-    "llamaindex": "^0.8.37",
+    "llamaindex": "^0.12.1",
     "lucide-react": "^0.536.0",
     "multer": "^2.0.2",
     "next": "15.4.5",
